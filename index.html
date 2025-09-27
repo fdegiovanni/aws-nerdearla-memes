@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nerdear Meme Generator - Powered by Amazon Q Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">🚀 Nerdear Meme Generator</h1>
+            <p class="subtitle">Powered by Amazon Q Developer</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="generator-card">
+                <h2>Genera tu meme perfecto</h2>
+                <p>Combina templates populares con texto automático o personalizado</p>
+                
+                <div class="controls">
+                    <button id="generateBtn" class="btn-primary">
+                        ✨ Generar Meme Aleatorio
+                    </button>
+                    <button id="customBtn" class="btn-secondary">
+                        🎨 Personalizar
+                    </button>
+                </div>
+
+                <div id="customControls" class="custom-controls hidden">
+                    <input type="text" id="topText" placeholder="Texto superior" maxlength="50">
+                    <input type="text" id="bottomText" placeholder="Texto inferior" maxlength="50">
+                    <button id="createCustomBtn" class="btn-accent">Crear Meme</button>
+                </div>
+
+                <div id="memeContainer" class="meme-container">
+                    <div class="placeholder">
+                        <div class="placeholder-icon">🎭</div>
+                        <p>¡Haz clic para generar tu primer meme!</p>
+                    </div>
+                </div>
+
+                <div id="memeActions" class="meme-actions hidden">
+                    <button id="downloadBtn" class="btn-download">📥 Descargar</button>
+                    <button id="shareBtn" class="btn-share">🔗 Compartir</button>
+                </div>
+            </div>
+
+            <div class="stats-card">
+                <h3>Estadísticas</h3>
+                <div class="stats-grid">
+                    <div class="stat">
+                        <span class="stat-number" id="memesGenerated">0</span>
+                        <span class="stat-label">Memes Generados</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" id="templatesUsed">0</span>
+                        <span class="stat-label">Templates Usados</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Creado con ❤️ para Nerdearla usando Amazon Q Developer</p>
+            <div class="tech-stack">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Amazon Q</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
