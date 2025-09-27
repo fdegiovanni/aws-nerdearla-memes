@@ -1,6 +1,6 @@
 # 🚀 Nerdear Meme Generator
 
-**Generador de memes creado para el Desafío 3 de Nerdearla 2024 usando Amazon Q Developer**
+**Generador de memes creado para el Desafío 3 de Nerdearla 2025 usando Amazon Q Developer**
 
 ![Nerdear Meme Generator](https://img.shields.io/badge/Nerdearla-2024-purple) ![Amazon Q](https://img.shields.io/badge/Amazon%20Q-Developer-orange) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
@@ -79,7 +79,7 @@ MIT License - Siéntete libre de usar este código para tus propios proyectos.
 
 ## 📞 Contacto
 
-Creado para Nerdearla 2024 - Desafío AWS Amazon Q Developer
+Creado para Nerdearla 2025 - Desafío AWS Amazon Q Developer
 
 ---
 
